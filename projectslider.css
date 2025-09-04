@@ -1,0 +1,288 @@
+.welditz_hidden_content_holder{
+  display: none;
+}
+
+.welditz_projects_flex_items{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.swiper {
+  width: 100%;
+  height: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.swiper-slide {
+  background-size: cover;
+  background-position: center;
+}
+
+.swiperBig {
+  height: 80%;
+  width: 100%;
+}
+
+.swiperSmall {
+  box-sizing: border-box;
+  padding: 10px 0;
+  height: 15%;
+}
+
+.swiperSmall .swiper-slide {
+  width: 25%;
+  margin-top: 5%;
+  height: 100%;
+  opacity: 0.4;
+}
+
+.swiperSmall .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.welditz_project_popover{
+  position: fixed;
+  width: 100%;
+  z-index: 11;
+  top: 15%;
+}
+
+
+@media screen and (max-width:991px) {
+.welditz_project_popover{
+top: 15%;
+height: 80%;
+overflow: scroll;
+}
+}
+
+
+
+.welditz_project_popover.hidepopover{
+  display: none;  
+}
+
+
+.welditz_project_popover .holds_all_inside_project_popover{
+  padding: 4rem 1rem;
+  background: #292930;
+  /*overflow: hidden;*/
+  position: relative;
+}
+
+.welditz_project_popover .holds_all_inside_project_popover:after{
+  content: '';
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 9999px;
+  background: #292930;
+  position: absolute;
+}
+
+
+@media screen and (min-width:1099px) {
+  .welditz_project_popover .holds_all_inside_project_popover .left_right{
+    max-width: 1024px;
+  }         
+}
+
+
+@media screen and (min-width:992px) {
+  .welditz_project_popover .holds_all_inside_project_popover .left_right{
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+  }         
+}
+@media screen and (max-width:991px) {
+  .welditz_project_popover .holds_all_inside_project_popover .left_right{
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: column-reverse;
+  }
+
+
+}
+
+
+
+
+@media screen and (min-width:992px) {
+  .welditz_project_popover .holds_all_inside_project_popover .left_right .left, 
+  .welditz_project_popover .holds_all_inside_project_popover .left_right .right{
+    width: 50%;
+    padding: 1rem;
+  }       
+}
+@media screen and (max-width:991px) {
+
+
+  .welditz_project_popover .holds_all_inside_project_popover .left_right .left, 
+  .welditz_project_popover .holds_all_inside_project_popover .left_right .right{
+    width: 100%;
+    padding: 1rem;
+  }
+
+
+}
+
+
+
+
+.welditz_project_popover .holds_all_inside_project_popover .overhider{
+  opacity: 0;
+  transition: all .2s ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  pointer-events: none;
+  z-index: 4;
+}
+.welditz_project_popover .holds_all_inside_project_popover .overhider.hidden{
+  opacity: 1;
+  transition: all .2s ease;
+}
+
+
+.welditz_holds_project_content{
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+}
+
+.welditz_holds_project_content h2,
+.welditz_holds_project_content h3,
+.welditz_holds_project_content h4,
+.welditz_holds_project_content h5{
+  text-decoration: uppercase;
+  font-weight: 400;
+}
+
+
+.welditz_holds_project_content h3,
+.welditz_holds_project_content h4,
+.welditz_holds_project_content h5{
+    letter-spacing: .72px;
+}
+
+.welditz_holds_project_content h2{
+  margin-top: 0;
+  margin-left: 0;
+  letter-spacing: 2px;
+}
+
+.welditz_holds_project_content hr{
+  max-width: 70%;
+  margin-left: 0;
+}
+
+.welditz_holds_project_content p{
+    font-weight: 400;
+    font-family: 'Open Sans', sans-serif;
+    letter-spacing: 1px;
+    line-height: 1.5em;
+}
+
+
+.holds_top_slider{
+  position: relative;
+  padding: 1rem;
+}
+
+.custom-nav-prev{
+  position: absolute;
+  left: 0;
+  bottom: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  z-index: 9;
+}
+
+.custom-nav-next{
+  position: absolute;
+  right: 20px;
+  bottom: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  z-index: 9;
+}
+
+.custom-nav-prev img,
+.custom-nav-next img{
+  vertical-align: unset !important; 
+  max-width: unset !important; 
+  display: unset !important;
+}
+
+
+.welditz_closes_popover{
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.blur_allstuff{
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: fixed;
+  pointer-events: none;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  opacity: 1;
+  transition: opacity .125s ease;
+  z-index: 10;
+}
+
+.blur_allstuff.hidden{
+  opacity: 0;
+  transition: opacity .125s ease;
+}
+
+.welditz_hiddenmainimage, .welditz_hiddenmainimage img{
+  width: 100%;
+}
