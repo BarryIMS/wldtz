@@ -2557,10 +2557,24 @@ animation: scrollText 600s linear infinite;
 color: #fff;
 text-transform: uppercase;
 font-weight: 400;
-font-size: 7rem;
 line-height: 1.5em;
 font-family: 'Bebas Neue', sans-serif;
 }
+
+
+
+             @media screen and (min-width:992px) {
+                .ticker h4{
+font-size: 7rem;
+}
+             }
+             @media screen and (max-width:991px) {
+                       .ticker h4{
+font-size: 2rem;
+}         
+             }
+
+
 
 .ticker h4 span{
 color: #34C695;
